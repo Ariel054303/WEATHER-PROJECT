@@ -1,0 +1,95 @@
+/* frontend/src/components/WeatherCard/WeatherCard.css */
+
+.weather-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 24px;
+  max-width: 450px;
+  margin: 20px auto;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  direction: rtl;
+  text-align: right;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.weather-card h2 {
+  margin-top: 0;
+  color: #333333;
+}
+
+.temp-display {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin: 10px 0;
+}
+
+.temp-main {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #007bff;
+}
+
+.feels-like {
+  color: #666666;
+  font-size: 0.95rem;
+}
+
+.description {
+  color: #555555;
+  text-transform: capitalize;
+}
+
+.divider {
+  border: 0;
+  border-top: 1px solid #eeeeee;
+  margin: 15px 0;
+}
+
+/* עיצוב סטטוס הטיול */
+.trip-status {
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.trip-status.suitable {
+  background-color: #e6f4ea;
+  border-right: 5px solid #28a745;
+}
+
+.trip-status.not-suitable {
+  background-color: #fce8e6;
+  border-right: 5px solid #dc3545;
+}
+
+.trip-status h3 {
+  margin: 0 0 5px 0;
+  font-size: 1.1rem;
+}
+
+.trip-status p {
+  margin: 0;
+  color: #333333;
+}
+
+/* עיצוב המלצת לבוש */
+.outfit-section h3 {
+  margin-top: 0;
+  color: #333333;
+}
+
+.outfit-section ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.outfit-section li {
+  padding: 6px 0;
+  border-bottom: 1px dashed #e0e0e0;
+  color: #444444;
+}
+
+.outfit-section li:last-child {
+  border-bottom: none;
+}
